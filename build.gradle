@@ -15,11 +15,11 @@ loom {
 	splitEnvironmentSourceSets()
 
 	mods {
-		"templatemod" {
-			sourceSet sourceSets.main
-			sourceSet sourceSets.client
-		}
-	}
+        "syalmod" {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.client
+        }
+    }
 }
 
 dependencies {
